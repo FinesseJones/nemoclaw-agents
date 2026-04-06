@@ -1,0 +1,396 @@
+================================================================================
+PROJECT INVENTORY - Development Projects & Localhost Ports
+================================================================================
+Scan Date: $(date)
+================================================================================
+
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: Local ~/Projects
+Scanning: Local ~/Projects
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️  Directory not found: /Users/finessejones1/Projects
+⚠️  Directory not found: /Users/finessejones1/Projects
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: Local ~/Developer
+Scanning: Local ~/Developer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚠️  Directory not found: /Users/finessejones1/Developer
+⚠️  Directory not found: /Users/finessejones1/Developer
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: Local ~/Documents
+Scanning: Local ~/Documents
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Found 0 projects in Local ~/Documents
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Found 0 projects in Local ~/Documents
+Scanning: Local ~/Desktop
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: Local ~/Desktop
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Found 0 projects in Local ~/Desktop
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: FinesseJones1 External - Projects
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Found 0 projects in Local ~/Desktop
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: FinesseJones1 External - Projects
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+Project: Project Developer/agent-zero
+Project: Project Developer/agent-zero
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero
+  Type: Python, Has .env, Has config
+  Type: Python, Has .env, Has config
+  Port(s): None found
+  Port(s): None found
+  Config Files: 3 found
+  Config Files: 3 found
+
+
+Project: Project Developer/open-notebook
+Project: Project Developer/open-notebook
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook
+  Type: Docker Compose
+  Type: Docker Compose
+  Port(s): None found
+  Port(s): None found
+  Config Files: 1 found
+  Config Files: 1 found
+
+
+Project: Projects In Progress/VisionPad/VisionPad
+Project: Projects In Progress/VisionPad/VisionPad
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad/VisionPad
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad/VisionPad
+  Type: Node.js, Has .env
+  Type: Node.js, Has .env
+  Port(s): None found
+  Port(s): None found
+  Config Files: 2 found
+  Config Files: 2 found
+
+
+Project: Projects In Progress/VisionPad
+Project: Projects In Progress/VisionPad
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad
+  Type: Node.js, Has .env
+  Type: Node.js, Has .env
+  Port(s): None found
+  Port(s): None found
+  Config Files: 4 found
+  Config Files: 4 found
+
+
+Project: Projects In Progress/VisionPad-main
+Project: Projects In Progress/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad-main
+  Type: Node.js
+  Type: Node.js
+  Port(s): None found
+  Port(s): None found
+  Config Files: 1 found
+  Config Files: 1 found
+
+
+Project: Projects In Progress/SurfSense/surfsense_browser_extension
+Project: Projects In Progress/SurfSense/surfsense_browser_extension
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense/surfsense_browser_extension
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense/surfsense_browser_extension
+  Type: Node.js
+  Type: Node.js
+  Port(s): None found
+  Port(s): None found
+  Config Files: 1 found
+  Config Files: 1 found
+
+
+Project: Projects In Progress/SurfSense/surfsense_web
+Project: Projects In Progress/SurfSense/surfsense_web
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense/surfsense_web
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense/surfsense_web
+  Type: Node.js, Docker, Has .env
+  Type: Node.js, Docker, Has .env
+  Port(s): None found
+  Port(s): None found
+  Config Files: 2 found
+  Config Files: 2 found
+
+
+Project: Projects In Progress/SurfSense
+Project: Projects In Progress/SurfSense
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense
+  Type: Docker Compose
+  Type: Docker Compose
+  Port(s): None found
+  Port(s): None found
+  Config Files: 6 found
+  Config Files: 6 found
+
+
+Project: Projects In Progress/SurfSense/surfsense_backend
+Project: Projects In Progress/SurfSense/surfsense_backend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense/surfsense_backend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense/surfsense_backend
+  Type: Python/Poetry, Docker, Has .env
+  Type: Python/Poetry, Docker, Has .env
+  Port(s): None found
+  Port(s): None found
+  Config Files: 2 found
+  Config Files: 2 found
+
+
+Project: Projects In Progress/suna
+Project: Projects In Progress/suna
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna
+  Type: Docker Compose
+  Type: Docker Compose
+  Port(s): None found
+  Port(s): None found
+  Config Files: 6 found
+  Config Files: 6 found
+
+
+Project: Projects In Progress/suna/frontend
+Project: Projects In Progress/suna/frontend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/frontend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/frontend
+  Type: Node.js, Docker
+  Type: Node.js, Docker
+  Port(s): None found
+  Port(s): None found
+  Config Files: 2 found
+  Config Files: 2 found
+
+
+Project: Projects In Progress/suna/backend
+Project: Projects In Progress/suna/backend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/backend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/backend
+  Type: Python/Poetry, Docker, Docker Compose, Has .env
+  Type: Python/Poetry, Docker, Docker Compose, Has .env
+  Port(s): None found
+  Port(s): None found
+  Config Files: 3 found
+  Config Files: 3 found
+
+
+Project: Projects In Progress/suna/backend
+Project: Projects In Progress/suna/backend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/backend
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/backend
+  Type: Python/Poetry, Docker, Docker Compose, Has .env
+  Type: Python/Poetry, Docker, Docker Compose, Has .env
+  Port(s): None found
+  Port(s): None found
+  Config Files: 3 found
+  Config Files: 3 found
+
+Project: Projects In Progress/suna/sdk
+
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/sdk
+Project: Projects In Progress/suna/sdk
+  Type: Python/Poetry
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna/sdk
+  Port(s): None found
+  Type: Python/Poetry
+  Port(s): None found
+  Config Files: 1 found
+  Config Files: 1 found
+
+
+Project: Project Documents/VisionPad-main
+Project: Project Documents/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main
+  Type: Node.js
+  Type: Node.js
+  Port(s): None found
+  Port(s): None found
+  Config Files: 1 found
+  Config Files: 1 found
+
+
+Project: Project Documents/jackson-camp-management
+Project: Project Documents/jackson-camp-management
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management
+  Type: Node.js
+  Type: Node.js
+  Port(s): None found
+  Port(s): None found
+  Config Files: 1 found
+  Config Files: 1 found
+
+
+Found 16 projects in FinesseJones1 External - Projects
+Found 16 projects in FinesseJones1 External - Projects
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Scanning: FinesseJones1 External - Root
+Scanning: FinesseJones1 External - Root
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Project: Projects/Project Developer/agent-zero
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero
+  Type: Python, Has .env, Has config
+  Port(s): None found
+  Config Files: 3 found
+
+Project: Projects/Project Developer/agent-zero
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero
+  Type: Python, Has .env, Has config
+  Port(s): None found
+  Config Files: 3 found
+
+Project: Projects/Project Developer/open-notebook
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook
+  Type: Docker Compose
+  Port(s): None found
+  Config Files: 1 found
+
+Project: Projects/Project Developer/open-notebook
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook
+  Type: Docker Compose
+  Port(s): None found
+  Config Files: 1 found
+
+Project: Projects/Projects In Progress/VisionPad
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad
+  Type: Node.js, Has .env
+  Port(s): None found
+  Config Files: 4 found
+
+Project: Projects/Projects In Progress/VisionPad
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad
+  Type: Node.js, Has .env
+  Port(s): None found
+  Config Files: 4 found
+
+Project: Projects/Projects In Progress/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad-main
+  Type: Node.js
+  Port(s): None found
+  Config Files: 1 found
+
+Project: Projects/Projects In Progress/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad-main
+  Type: Node.js
+  Port(s): None found
+  Config Files: 1 found
+
+Project: Projects/Projects In Progress/SurfSense
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense
+  Type: Docker Compose
+  Port(s): None found
+  Config Files: 6 found
+
+Project: Projects/Projects In Progress/SurfSense
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense
+  Type: Docker Compose
+  Port(s): None found
+  Config Files: 6 found
+
+Project: Projects/Projects In Progress/suna
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna
+  Type: Docker Compose
+  Port(s): None found
+
+  Config Files: 6 found
+Project: Projects/Projects In Progress/suna
+  Full Path: /Volumes/FinesseJones1 External/Projects/Projects In Progress/suna
+  Type: Docker Compose
+  Port(s): None found
+  Config Files: 6 found
+
+Project: Projects/Project Documents/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main
+  Type: Node.js
+  Port(s): None found
+
+  Config Files: 1 found
+Project: Projects/Project Documents/VisionPad-main
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main
+  Type: Node.js
+  Port(s): None found
+  Config Files: 1 found
+
+Project: Projects/Project Documents/jackson-camp-management
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management
+  Type: Node.js
+  Port(s): None found
+  Config Files: 1 found
+
+
+Project: Projects/Project Documents/jackson-camp-management
+Found 8 projects in FinesseJones1 External - Root
+  Full Path: /Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management
+
+  Type: Node.js
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Port(s): None found
+  Config Files: 1 found
+Scanning: FinesseJones1 - Root
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Found 8 projects in FinesseJones1 External - Root
+⚠️  Directory not found: /Volumes/FinesseJones1
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SCAN COMPLETE
+Scanning: FinesseJones1 - Root
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  Directory not found: /Volumes/FinesseJones1
+📊 Results saved to:
+
+   Text: /Volumes/FinesseJones1 External/Projects/Project Developer/projects_inventory.txt
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   CSV:  /Volumes/FinesseJones1 External/Projects/Project Developer/projects_inventory.csv
+SCAN COMPLETE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+📊 Results saved to:
+Total projects found: 48
+   Text: /Volumes/FinesseJones1 External/Projects/Project Developer/projects_inventory.txt
+
+   CSV:  /Volumes/FinesseJones1 External/Projects/Project Developer/projects_inventory.csv
+Common ports detected:
+
+Total projects found: 48
+
+Common ports detected:

@@ -1,0 +1,63 @@
+{
+  "7883f9c13012795fa8012fdf21be47754bd88e40701d8117a8abef94ab5c4fb7": {
+    "deviceId": "7883f9c13012795fa8012fdf21be47754bd88e40701d8117a8abef94ab5c4fb7",
+    "publicKey": "bU74G2ykPmXGfCmbGbhG_LSCFD1_DTk9RIyYSTpPo8E",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "5b94eb5114c44584bdef8594f377edc5",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1770165624177
+      }
+    },
+    "createdAtMs": 1770165624177,
+    "approvedAtMs": 1770165624177
+  },
+  "bc7d60e092a4a1de54ef68981eefcc16a835cfbddbc550b765b50684c9f7672c": {
+    "deviceId": "bc7d60e092a4a1de54ef68981eefcc16a835cfbddbc550b765b50684c9f7672c",
+    "publicKey": "ohD0RVFCGAGt4P2zoA_QQ5J0MEUelyLL17h2nZ-q6c4",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "d65b9caf529d4042a9801c210435ec52",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "createdAtMs": 1770167073866,
+        "lastUsedAtMs": 1770168452442
+      }
+    },
+    "createdAtMs": 1770167073866,
+    "approvedAtMs": 1770167073866
+  }
+}

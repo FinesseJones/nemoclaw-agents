@@ -1,0 +1,31 @@
+🤖 AGENT ZERO - PROJECT ORGANIZATION MISSION
+
+📋 Quick Brief:
+You have 3 files to read that contain everything you need:
+
+1. AGENT_ZERO_INSTRUCTIONS.txt (START HERE - simple step-by-step guide)
+2. AGENT_ZERO_ORGANIZATION_BRIEF.md (detailed technical brief)
+3. organization_data.json (structured data for processing)
+
+📊 The Situation:
+- 15 projects scattered across drives
+- 3 are duplicates (VisionPad copies)
+- 10 port conflicts
+- Everything needs to go into one organized folder
+
+🎯 Your Mission:
+1. Delete 2 duplicate VisionPad copies (save 850 MB)
+2. Move 4 projects to the target folder
+3. Update port configs in 4 projects
+4. Create a PROJECT_REGISTRY.md file
+5. Verify everything worked
+
+⚠️ Critical Rules:
+- DON'T touch /Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero (that's you!)
+- DON'T touch /Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook (already correct)
+- DO confirm before deleting anything
+- DO show progress with checkboxes (user has ADHD)
+
+✅ Success = 6 projects organized, 0 duplicates, 0 port conflicts
+
+All details are in the files above. Start with AGENT_ZERO_INSTRUCTIONS.txt!
