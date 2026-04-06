@@ -1,0 +1,150 @@
+{
+  "gateway": {
+    "bind": "loopback",
+    "port": 18789,
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "0cd97ec740df4c572a77eb96ca2b0cf2a6700232ff9993d39a990c8d394da2fb"
+    }
+  },
+  "models": {
+    "providers": {
+      "lmstudio": {
+        "baseUrl": "http://host.docker.internal:1234/v1",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "*",
+            "name": "LM Studio Model"
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "lmstudio/*"
+      },
+      "sandbox": {
+        "mode": "non-main",
+        "docker": {
+          "capDrop": [
+            "ALL"
+          ],
+          "network": "none",
+          "user": "1000:1000"
+        }
+      },
+      "workspace": "/home/node/.openclaw/workspace"
+    },
+    "list": [
+      {
+        "id": "directors-assistant",
+        "name": "Director's Assistant",
+        "default": true,
+        "identity": {
+          "name": "Director's Assistant"
+        }
+      },
+      {
+        "id": "screenwriter",
+        "name": "Screenwriter",
+        "workspace": "/home/node/.openclaw/workspace/scripts",
+        "identity": {
+          "name": "Screenwriter"
+        }
+      },
+      {
+        "id": "story-analyst",
+        "name": "Story Analyst",
+        "workspace": "/home/node/.openclaw/workspace/analysis",
+        "identity": {
+          "name": "Story Analyst"
+        }
+      },
+      {
+        "id": "character-developer",
+        "name": "Character Developer",
+        "workspace": "/home/node/.openclaw/workspace/characters",
+        "identity": {
+          "name": "Character Developer"
+        }
+      },
+      {
+        "id": "dialogue-specialist",
+        "name": "Dialogue Specialist",
+        "workspace": "/home/node/.openclaw/workspace/scripts",
+        "identity": {
+          "name": "Dialogue Specialist"
+        }
+      },
+      {
+        "id": "production-planner",
+        "name": "Production Planner",
+        "workspace": "/home/node/.openclaw/workspace/production",
+        "identity": {
+          "name": "Production Planner"
+        }
+      },
+      {
+        "id": "research-specialist",
+        "name": "Research Specialist",
+        "workspace": "/home/node/.openclaw/workspace/research",
+        "identity": {
+          "name": "Research Specialist"
+        }
+      },
+      {
+        "id": "visual-storyteller",
+        "name": "Visual Storyteller",
+        "workspace": "/home/node/.openclaw/workspace/visual",
+        "identity": {
+          "name": "Visual Storyteller"
+        }
+      },
+      {
+        "id": "script-formatter",
+        "name": "Script Formatter",
+        "workspace": "/home/node/.openclaw/workspace/scripts",
+        "identity": {
+          "name": "Script Formatter"
+        }
+      },
+      {
+        "id": "transcription-specialist",
+        "name": "Transcription Specialist",
+        "workspace": "/home/node/.openclaw/workspace/transcripts",
+        "identity": {
+          "name": "Transcription Specialist"
+        }
+      },
+      {
+        "id": "pitch-specialist",
+        "name": "Pitch Specialist",
+        "workspace": "/home/node/.openclaw/workspace/pitches",
+        "identity": {
+          "name": "Pitch Specialist"
+        }
+      },
+      {
+        "id": "continuity-checker",
+        "name": "Continuity Checker",
+        "workspace": "/home/node/.openclaw/workspace/scripts",
+        "identity": {
+          "name": "Continuity Checker"
+        }
+      }
+    ]
+  },
+  "tools": {
+    "agentToAgent": {
+      "enabled": true
+    }
+  },
+  "logging": {
+    "level": "info",
+    "file": "/home/node/.openclaw/logs/openclaw.log"
+  }
+}

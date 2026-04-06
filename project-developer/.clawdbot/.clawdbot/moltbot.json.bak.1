@@ -1,0 +1,121 @@
+{
+  "diagnostics": {
+    "enabled": true
+  },
+  "logging": {
+    "level": "info",
+    "file": "/home/node/logs/moltbot.log",
+    "redactSensitive": "tools"
+  },
+  "update": {
+    "checkOnStart": true
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true
+  },
+  "models": {
+    "providers": {
+      "lmstudio": {
+        "baseUrl": "http://host.docker.internal:1234/v1",
+        "apiKey": "not-required",
+        "api": "openai-responses",
+        "models": [
+          {
+            "id": "*",
+            "name": "LM Studio",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "lmstudio/liquidai/lfm2-2.6b-exp"
+      },
+      "workspace": "/home/node/clawd",
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      },
+      "sandbox": {
+        "mode": "non-main"
+      }
+    },
+    "list": [
+      {
+        "id": "directors-assistant",
+        "default": true,
+        "name": "Director's Assistant",
+        "agentDir": "/home/node/.clawdbot/agents/directors-assistant",
+        "model": "lmstudio/liquidai/lfm2-2.6b-exp",
+        "identity": {
+          "name": "Director's Assistant"
+        }
+      }
+    ]
+  },
+  "tools": {
+    "allow": [
+      "bash",
+      "process",
+      "read",
+      "write",
+      "edit",
+      "sessions_list",
+      "sessions_history",
+      "sessions_send"
+    ]
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "lan",
+    "controlUi": {
+      "allowInsecureAuth": true,
+      "dangerouslyDisableDeviceAuth": true
+    },
+    "auth": {
+      "mode": "token",
+      "token": "0cd97ec740df4c572a77eb96ca2b0cf2a6700232ff9993d39a990c8d394da2fb",
+      "password": "b7x9-Quartz-Veil-Runner-8821"
+    },
+    "trustedProxies": [
+      "0.0.0.0/0",
+      "127.0.0.1",
+      "::1"
+    ]
+  },
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "/home/node/.clawdbot/skills"
+      ],
+      "watch": true
+    }
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.1.27-beta.1",
+    "lastTouchedAt": "2026-02-09T08:47:06.101Z"
+  }
+}

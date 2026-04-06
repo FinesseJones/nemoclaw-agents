@@ -1,0 +1,298 @@
+{
+  "logging": {
+    "level": "info",
+    "file": "/home/node/logs/moltbot.log",
+    "redactSensitive": "tools"
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true
+  },
+  "models": {
+    "providers": {
+      "lmstudio": {
+        "baseUrl": "http://host.docker.internal:1234/v1",
+        "apiKey": "not-required",
+        "api": "openai-responses",
+        "models": [
+          {
+            "id": "*",
+            "name": "LM Studio",
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "lmstudio/*"
+      },
+      "workspace": "/home/node/clawd",
+      "sandbox": {
+        "mode": "non-main"
+      },
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      }
+    },
+    "list": [
+      {
+        "id": "directors-assistant",
+        "default": true,
+        "name": "Director's Assistant",
+        "agentDir": "/home/node/.clawdbot/agents/directors-assistant",
+        "model": "lmstudio/lfm2-2.6b-exp",
+        "identity": {
+          "name": "Director's Assistant"
+        }
+      },
+      {
+        "id": "screenwriter",
+        "name": "Screenwriter",
+        "workspace": "/home/node/clawd/scripts",
+        "agentDir": "/home/node/.clawdbot/agents/screenwriter",
+        "identity": {
+          "name": "Screenwriter"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit"
+          ]
+        }
+      },
+      {
+        "id": "story-analyst",
+        "name": "Story Analyst",
+        "workspace": "/home/node/clawd/analysis",
+        "agentDir": "/home/node/.clawdbot/agents/story-analyst",
+        "identity": {
+          "name": "Story Analyst"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "browser"
+          ]
+        }
+      },
+      {
+        "id": "character-developer",
+        "name": "Character Developer",
+        "workspace": "/home/node/clawd/characters",
+        "agentDir": "/home/node/.clawdbot/agents/character-developer",
+        "identity": {
+          "name": "Character Developer"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit"
+          ]
+        }
+      },
+      {
+        "id": "dialogue-specialist",
+        "name": "Dialogue Specialist",
+        "workspace": "/home/node/clawd/scripts",
+        "agentDir": "/home/node/.clawdbot/agents/dialogue-specialist",
+        "identity": {
+          "name": "Dialogue Specialist"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit"
+          ]
+        }
+      },
+      {
+        "id": "production-planner",
+        "name": "Production Planner",
+        "workspace": "/home/node/clawd/production",
+        "agentDir": "/home/node/.clawdbot/agents/production-planner",
+        "identity": {
+          "name": "Production Planner"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "bash",
+            "process"
+          ]
+        }
+      },
+      {
+        "id": "research-specialist",
+        "name": "Research Specialist",
+        "workspace": "/home/node/clawd/research",
+        "agentDir": "/home/node/.clawdbot/agents/research-specialist",
+        "identity": {
+          "name": "Research Specialist"
+        },
+        "tools": {
+          "allow": [
+            "browser",
+            "read",
+            "write"
+          ]
+        }
+      },
+      {
+        "id": "visual-storyteller",
+        "name": "Visual Storyteller",
+        "workspace": "/home/node/clawd/visual",
+        "agentDir": "/home/node/.clawdbot/agents/visual-storyteller",
+        "identity": {
+          "name": "Visual Storyteller"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "browser"
+          ]
+        }
+      },
+      {
+        "id": "script-formatter",
+        "name": "Script Formatter",
+        "workspace": "/home/node/clawd/scripts",
+        "agentDir": "/home/node/.clawdbot/agents/script-formatter",
+        "model": "liquid/lfm2.5-1.2b",
+        "identity": {
+          "name": "Script Formatter"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit"
+          ]
+        }
+      },
+      {
+        "id": "transcription-specialist",
+        "name": "Transcription Specialist",
+        "workspace": "/home/node/clawd/transcripts",
+        "agentDir": "/home/node/.clawdbot/agents/transcription-specialist",
+        "model": "lmstudio/lfm2-2.6b-transcript",
+        "identity": {
+          "name": "Transcription Specialist"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write"
+          ]
+        }
+      },
+      {
+        "id": "pitch-specialist",
+        "name": "Pitch Specialist",
+        "workspace": "/home/node/clawd/pitches",
+        "agentDir": "/home/node/.clawdbot/agents/pitch-specialist",
+        "identity": {
+          "name": "Pitch Specialist"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "browser"
+          ]
+        }
+      },
+      {
+        "id": "continuity-checker",
+        "name": "Continuity Checker",
+        "workspace": "/home/node/clawd/scripts",
+        "agentDir": "/home/node/.clawdbot/agents/continuity-checker",
+        "identity": {
+          "name": "Continuity Checker"
+        },
+        "tools": {
+          "allow": [
+            "read",
+            "write",
+            "edit"
+          ]
+        }
+      },
+      {
+        "id": "main",
+        "name": "main",
+        "workspace": "/root/clawd-main",
+        "agentDir": "/home/node/.openclaw/agents/main/agent"
+      }
+    ]
+  },
+  "tools": {
+    "allow": [
+      "bash",
+      "process",
+      "read",
+      "write",
+      "edit",
+      "sessions_list",
+      "sessions_history",
+      "sessions_send"
+    ]
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "loopback",
+    "controlUi": {
+      "allowInsecureAuth": false,
+      "dangerouslyDisableDeviceAuth": false
+    },
+    "auth": {
+      "mode": "token",
+      "password": "Fragility6-Cut2-Bunkhouse9-Grain8-Peddling0",
+      "token": "0cd97ec740df4c572a77eb96ca2b0cf2a6700232ff9993d39a990c8d394da2fb"
+    },
+    "trustedProxies": [
+      "172.28.0.1",
+      "172.28.0.40"
+    ]
+  },
+  "skills": {
+    "load": {
+      "extraDirs": [
+        "/home/node/.clawdbot/skills"
+      ],
+      "watch": true
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.1.27-beta.1",
+    "lastTouchedAt": "2026-02-04T00:39:03.470Z"
+  }
+}

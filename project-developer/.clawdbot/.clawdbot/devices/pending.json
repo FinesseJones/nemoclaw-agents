@@ -1,0 +1,23 @@
+{
+  "e1af5bfe-aa48-4b11-92a4-c578489b6cf0": {
+    "requestId": "e1af5bfe-aa48-4b11-92a4-c578489b6cf0",
+    "deviceId": "d17e6d4590fe0cbc25a6a0e34821b3bdcc6451be4b2d6c8f959880eaf0df0eeb",
+    "publicKey": "RUAv7zNaLCFy9G-jd2hwGZmYAY8Au4haSz7IopOgLxw",
+    "platform": "MacIntel",
+    "clientId": "moltbot-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "remoteIp": "172.23.0.1",
+    "silent": false,
+    "isRepair": false,
+    "ts": 1770236423387
+  }
+}

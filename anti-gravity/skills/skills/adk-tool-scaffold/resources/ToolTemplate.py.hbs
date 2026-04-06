@@ -1,0 +1,22 @@
+from adk.core import BaseTool
+import json
+
+class {{ToolName}}Tool(BaseTool):
+    def get_schema(self):
+        # TODO: Define the JSON schema for this tool's inputs
+        return {
+            "name": "{{ToolName|lower}}_tool",
+            "description": "Description of what {{ToolName}} does.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    # Add arguments here
+                }
+            }
+        }
+
+    def execute(self, arguments):
+        # TODO: Implement logic.
+        # args = json.loads(arguments)
+        print(f"Executing {{ToolName}} with {arguments}")
+        return "Not implemented yet"
