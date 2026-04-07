@@ -1,0 +1,226 @@
+You are organizing all development projects on this system. Here's what you need to do:
+
+## YOUR MISSION
+Organize 15 development projects scattered across the system into one clean directory structure, eliminate duplicates, assign unique ports to avoid conflicts, and prepare everything for IPFS/Forgejo/ZeroNet deployment.
+
+## KEY FILES TO READ
+1. `/Volumes/FinesseJones1 External/Projects/Project Developer/AGENT_ZERO_ORGANIZATION_BRIEF.md` - Complete human-readable briefing
+2. `/Volumes/FinesseJones1 External/Projects/Project Developer/organization_data.json` - Structured data for programmatic processing
+3. `/Volumes/FinesseJones1 External/Projects/Project Developer/PROJECT_INVENTORY_20260115_223005.csv` - Raw inventory data
+
+## CURRENT SITUATION
+- **15 projects** found across drives
+- **2 already organized** (agent-zero, open-notebook)
+- **13 need organizing**
+- **3 duplicate VisionPad copies** (keep newest, delete 2)
+- **10 port conflicts** that need fixing
+- **~850 MB** can be reclaimed by removing duplicates
+
+## TARGET STRUCTURE
+All projects should end up here:
+```
+/Volumes/FinesseJones1 External/Projects/Project Developer/
+```
+
+## CRITICAL PROJECTS (DON'T TOUCH)
+- `/Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero` - That's me! Don't move or modify.
+- `/Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook` - Already organized correctly
+
+## BIGGEST ISSUES TO FIX
+
+### Issue 1: VisionPad Duplicates
+There are 3 copies of VisionPad:
+1. ✅ **KEEP**: `/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad` (564 MB, modified today)
+2. ❌ **DELETE**: `/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad/VisionPad` (282 MB, nested old copy)
+3. ❌ **DELETE**: `/Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main` (1 MB, minimal copy)
+
+**Action**: Move #1 to target, delete #2 and #3
+
+### Issue 2: Port 3000 Conflict
+5 projects want port 3000:
+- SurfSense web
+- suna frontend  
+- surfsense_backend
+- SurfSense main
+- surfsense_web
+
+**Solution**: Assign unique ports:
+- VisionPad: 3100
+- SurfSense web: 3200
+- Suna frontend: 3300
+- Jackson camp: 3400
+
+### Issue 3: Port 8000 Conflict
+5 projects want port 8000 for their backends.
+
+**Solution**: Stagger backend ports:
+- SurfSense API: 8200
+- Suna backend: 8300
+
+## RECOMMENDED EXECUTION ORDER
+
+### Phase 1: Safety First
+```bash
+# Create a backup location (just in case)
+mkdir -p "/Volumes/FinesseJones1 External/Projects/.backup_before_organization_$(date +%Y%m%d)"
+```
+
+### Phase 2: Remove Duplicates
+```bash
+# Delete the 2 VisionPad duplicates
+rm -rf "/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad/VisionPad"
+rm -rf "/Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main"
+```
+**Space saved**: 283 MB
+
+### Phase 3: Move Projects
+```bash
+# Move VisionPad
+mv "/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad" \
+   "/Volumes/FinesseJones1 External/Projects/Project Developer/visionpad"
+
+# Move SurfSense (entire folder with all components)
+mv "/Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense" \
+   "/Volumes/FinesseJones1 External/Projects/Project Developer/surfsense"
+
+# Move Suna (LARGEST - 3.7GB - entire folder)
+mv "/Volumes/FinesseJones1 External/Projects/Projects In Progress/suna" \
+   "/Volumes/FinesseJones1 External/Projects/Project Developer/suna"
+
+# Move jackson-camp-management
+mv "/Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management" \
+   "/Volumes/FinesseJones1 External/Projects/Project Developer/jackson-camp-management"
+```
+
+### Phase 4: Fix Port Configurations
+
+**VisionPad** - Edit `vite.config.js`:
+```javascript
+export default defineConfig({
+  server: {
+    port: 3100  // Changed from 8080
+  }
+})
+```
+
+**SurfSense** - Edit `docker-compose.yml`:
+```yaml
+services:
+  web:
+    ports:
+      - "3200:3000"  # Changed from 3000:3000
+  api:
+    ports:
+      - "8200:8000"  # Changed from 8000:8000
+```
+
+**Suna** - Edit `docker-compose.yaml`:
+```yaml
+services:
+  frontend:
+    ports:
+      - "3300:3000"  # Changed from 3000:3000
+  backend:
+    ports:
+      - "8300:8000"  # Changed from 8000:8000
+  redis:
+    ports:
+      - "6380:6379"  # Changed from 6379:6379 to avoid SurfSense conflict
+```
+
+**Jackson Camp** - Edit `vite.config.js`:
+```javascript
+export default defineConfig({
+  server: {
+    port: 3400  // Add this
+  }
+})
+```
+
+### Phase 5: Create Project Registry
+Create a file at `/Volumes/FinesseJones1 External/Projects/Project Developer/PROJECT_REGISTRY.md`:
+
+```markdown
+# Project Registry
+
+Last Updated: $(date)
+
+## All Projects
+
+| Project | Port(s) | Type | Start Command | Status |
+|---------|---------|------|---------------|--------|
+| agent-zero | 5100, 1234, 2079 | Python | python run_ui.py --port 5100 | ✅ Active |
+| open-notebook | 5055, 8502 | Docker | docker-compose up | ⚪ Ready |
+| visionpad | 3100 | Node.js/Vite | npm run dev | ⚪ Ready |
+| surfsense | 3200, 8200, 5432, 6379 | Full Stack | docker-compose up | ⚪ Ready |
+| suna | 3300, 8300, 6380 | Full Stack | docker-compose up | ⚪ Ready |
+| jackson-camp | 3400 | Node.js/Vite | npm run dev | ⚪ Ready |
+
+## Port Assignments
+
+- **3100**: VisionPad
+- **3200**: SurfSense web
+- **3300**: Suna frontend
+- **3400**: Jackson Camp
+- **5055**: Open Notebook
+- **5100**: Agent Zero UI
+- **5432/5433**: SurfSense PostgreSQL
+- **6379**: SurfSense Redis
+- **6380**: Suna Redis
+- **8200**: SurfSense API
+- **8300**: Suna backend
+- **8502**: Open Notebook secondary
+- **9229**: SurfSense debug
+
+## Project Sizes
+
+- **suna**: 3,745 MB (largest)
+- **agent-zero**: 2,543 MB
+- **visionpad**: 564 MB
+- **surfsense**: 68 MB (+ components)
+- **jackson-camp**: 1 MB
+- **open-notebook**: 5 MB
+
+**Total**: ~10 GB
+```
+
+### Phase 6: Verify Success
+```bash
+# Check all projects are in place
+ls -la "/Volumes/FinesseJones1 External/Projects/Project Developer/"
+
+# Should show:
+# - agent-zero/
+# - open-notebook/
+# - visionpad/
+# - surfsense/
+# - suna/
+# - jackson-camp-management/
+# - PROJECT_REGISTRY.md
+# - organization_data.json
+# - AGENT_ZERO_ORGANIZATION_BRIEF.md
+```
+
+## SUCCESS CRITERIA
+✅ All 6 projects in target directory  
+✅ No duplicates remain  
+✅ All ports unique (no conflicts)  
+✅ PROJECT_REGISTRY.md created  
+✅ ~850 MB disk space reclaimed  
+✅ All config files updated with new ports  
+
+## IMPORTANT NOTES FOR AGENT ZERO
+- The user has ADHD - provide clear progress updates with checkboxes
+- Always show "before" and "after" states
+- Confirm before deleting anything
+- If any step fails, stop and report the issue
+- The suna project is 3.7GB - moving it will take time
+- Don't modify agent-zero (that's you!) or open-notebook (already correct)
+
+## DEPLOYMENT NEXT STEPS (After Organization)
+Once organized, these projects will be ready for:
+1. **IPFS**: visionpad, jackson-camp (static sites)
+2. **Forgejo**: All projects (git repositories)
+3. **ZeroNet**: visionpad, open-notebook (static builds)
+
+Good luck! The user is counting on you to organize this cleanly and efficiently.

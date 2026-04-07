@@ -1,0 +1,344 @@
+{
+  "mission": "Organize all development projects, consolidate duplicates, assign unique ports, prepare for IPFS/Forgejo/ZeroNet deployment",
+  "timestamp": "2026-01-15T22:30:00-06:00",
+  "system": {
+    "os": "macOS 14+ (arm64)",
+    "user_home": "/Users/finessejones1",
+    "primary_drive": "/Volumes/FinesseJones1 External",
+    "target_directory": "/Volumes/FinesseJones1 External/Projects/Project Developer"
+  },
+  "summary": {
+    "total_projects_found": 15,
+    "unique_projects": 9,
+    "duplicates_to_remove": 6,
+    "projects_already_organized": 2,
+    "projects_to_organize": 13,
+    "total_storage_used_mb": 10240,
+    "storage_to_reclaim_mb": 850,
+    "port_conflicts": 10,
+    "port_conflicts_after_fix": 0
+  },
+  "projects": [
+    {
+      "id": "agent-zero",
+      "name": "agent-zero",
+      "current_path": "/Volumes/FinesseJones1 External/Projects/Project Developer/agent-zero",
+      "status": "organized",
+      "type": ["Python"],
+      "ports_current": [1234, 2079],
+      "ports_assigned": [1234, 2079],
+      "size_mb": 2543,
+      "last_modified": "2026-01-15T12:18:00",
+      "active": true,
+      "action": "none",
+      "notes": "Current Agent Zero instance - already organized"
+    },
+    {
+      "id": "open-notebook",
+      "name": "open-notebook",
+      "current_path": "/Volumes/FinesseJones1 External/Projects/Project Developer/open-notebook",
+      "status": "organized",
+      "type": ["Docker-Compose"],
+      "ports_current": [5055, 8502],
+      "ports_assigned": [5055, 8502],
+      "size_mb": 5,
+      "last_modified": "2025-12-21T15:20:00",
+      "active": false,
+      "action": "none",
+      "notes": "Already organized, no conflicts"
+    },
+    {
+      "id": "visionpad",
+      "name": "visionpad",
+      "current_path": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad",
+      "target_path": "/Volumes/FinesseJones1 External/Projects/Project Developer/visionpad",
+      "status": "needs_organization",
+      "type": ["Node.js", "Vite"],
+      "framework": "Vite",
+      "ports_current": [8080],
+      "ports_assigned": [3100],
+      "size_mb": 564,
+      "last_modified": "2026-01-15T16:56:00",
+      "active": true,
+      "action": "move",
+      "duplicates": [
+        {
+          "path": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad/VisionPad",
+          "size_mb": 282,
+          "last_modified": "2025-12-16T19:03:00",
+          "action": "delete",
+          "reason": "Nested older copy"
+        },
+        {
+          "path": "/Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main",
+          "size_mb": 1,
+          "last_modified": "2025-12-11T13:31:00",
+          "action": "delete",
+          "reason": "Minimal outdated copy"
+        }
+      ],
+      "config_updates": [
+        {
+          "file": "vite.config.js",
+          "change": "Update server.port from 8080 to 3100"
+        }
+      ],
+      "notes": "Keep most recent root version, delete 2 duplicates"
+    },
+    {
+      "id": "surfsense",
+      "name": "surfsense",
+      "current_path": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense",
+      "target_path": "/Volumes/FinesseJones1 External/Projects/Project Developer/surfsense",
+      "status": "needs_organization",
+      "type": ["Docker-Compose", "Full-Stack"],
+      "components": [
+        {
+          "name": "browser_extension",
+          "type": "Node.js",
+          "path": "surfsense_browser_extension",
+          "ports": []
+        },
+        {
+          "name": "web",
+          "type": "Node.js + Next.js",
+          "path": "surfsense_web",
+          "ports": [3000, 8000, 9229]
+        },
+        {
+          "name": "backend",
+          "type": "Python-Poetry",
+          "path": "surfsense_backend",
+          "ports": [3000, 5050, 5432, 5433, 5555, 6379, 8000]
+        }
+      ],
+      "ports_current": [3000, 5050, 5432, 5433, 6379, 8000, 9229],
+      "ports_assigned": [3200, 8200, 5432, 5433, 6379, 9229],
+      "size_mb": 68,
+      "last_modified": "2025-12-11T13:35:00",
+      "active": false,
+      "action": "move_entire_folder",
+      "config_updates": [
+        {
+          "file": "docker-compose.yml",
+          "changes": [
+            "web service: change ports from '3000:3000' to '3200:3000'",
+            "api service: change ports from '8000:8000' to '8200:8000'"
+          ]
+        }
+      ],
+      "notes": "Multi-component application, move entire folder structure"
+    },
+    {
+      "id": "suna",
+      "name": "suna",
+      "current_path": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/suna",
+      "target_path": "/Volumes/FinesseJones1 External/Projects/Project Developer/suna",
+      "status": "needs_organization",
+      "type": ["Docker-Compose", "Full-Stack"],
+      "components": [
+        {
+          "name": "frontend",
+          "type": "Node.js + Next.js",
+          "path": "frontend",
+          "ports": [3000, 8000],
+          "size_mb": 3224
+        },
+        {
+          "name": "backend",
+          "type": "Python-Poetry + Docker-Compose",
+          "path": "backend",
+          "ports": [6379, 8000],
+          "size_mb": 154
+        },
+        {
+          "name": "sdk",
+          "type": "Python-Poetry",
+          "path": "sdk",
+          "ports": [],
+          "size_mb": 1
+        }
+      ],
+      "ports_current": [3000, 6379, 8000],
+      "ports_assigned": [3300, 8300, 6380],
+      "size_mb": 3745,
+      "last_modified": "2025-12-03T10:31:00",
+      "active": false,
+      "action": "move_entire_folder",
+      "config_updates": [
+        {
+          "file": "docker-compose.yaml",
+          "changes": [
+            "frontend: change ports from '3000:3000' to '3300:3000'",
+            "backend: change ports from '8000:8000' to '8300:8000'",
+            "redis: change ports from '6379:6379' to '6380:6379'"
+          ]
+        }
+      ],
+      "notes": "LARGEST project (3.7GB), multi-component, move entire folder"
+    },
+    {
+      "id": "jackson-camp",
+      "name": "jackson-camp-management",
+      "current_path": "/Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management",
+      "target_path": "/Volumes/FinesseJones1 External/Projects/Project Developer/jackson-camp-management",
+      "status": "needs_organization",
+      "type": ["Node.js", "Vite"],
+      "framework": "Vite",
+      "ports_current": [],
+      "ports_assigned": [3400],
+      "size_mb": 1,
+      "last_modified": "2025-12-11T13:31:00",
+      "active": false,
+      "action": "move",
+      "config_updates": [
+        {
+          "file": "vite.config.js",
+          "change": "Add server.port: 3400"
+        }
+      ],
+      "notes": "Small project, minimal config needed"
+    }
+  ],
+  "port_assignments": {
+    "3100": "visionpad",
+    "3200": "surfsense (web)",
+    "3300": "suna (frontend)",
+    "3400": "jackson-camp-management",
+    "5055": "open-notebook",
+    "5100": "agent-zero (UI)",
+    "5432": "surfsense (postgres primary)",
+    "5433": "surfsense (postgres replica)",
+    "6379": "surfsense (redis)",
+    "6380": "suna (redis)",
+    "8200": "surfsense (api)",
+    "8300": "suna (backend)",
+    "8502": "open-notebook (secondary)",
+    "9229": "surfsense (debug)"
+  },
+  "action_plan": {
+    "phase1_backup": {
+      "description": "Create backup before any moves",
+      "commands": [
+        "mkdir -p '/Volumes/FinesseJones1 External/Projects/.backup_before_organization_$(date +%Y%m%d)'",
+        "echo 'Backup location created for safety'"
+      ]
+    },
+    "phase2_deduplication": {
+      "description": "Remove duplicate VisionPad copies",
+      "actions": [
+        {
+          "action": "delete",
+          "path": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad/VisionPad",
+          "reason": "Nested older duplicate",
+          "size_mb": 282
+        },
+        {
+          "action": "delete",
+          "path": "/Volumes/FinesseJones1 External/Projects/Project Documents/VisionPad-main",
+          "reason": "Minimal outdated duplicate",
+          "size_mb": 1
+        }
+      ],
+      "space_reclaimed_mb": 283
+    },
+    "phase3_organization": {
+      "description": "Move projects to target directory",
+      "actions": [
+        {
+          "source": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/VisionPad",
+          "target": "/Volumes/FinesseJones1 External/Projects/Project Developer/visionpad",
+          "size_mb": 564
+        },
+        {
+          "source": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/SurfSense",
+          "target": "/Volumes/FinesseJones1 External/Projects/Project Developer/surfsense",
+          "size_mb": 68,
+          "note": "Move entire folder with all components"
+        },
+        {
+          "source": "/Volumes/FinesseJones1 External/Projects/Projects In Progress/suna",
+          "target": "/Volumes/FinesseJones1 External/Projects/Project Developer/suna",
+          "size_mb": 3745,
+          "note": "LARGEST - Move entire folder with all components"
+        },
+        {
+          "source": "/Volumes/FinesseJones1 External/Projects/Project Documents/jackson-camp-management",
+          "target": "/Volumes/FinesseJones1 External/Projects/Project Developer/jackson-camp-management",
+          "size_mb": 1
+        }
+      ]
+    },
+    "phase4_configuration": {
+      "description": "Update port configurations",
+      "actions": [
+        {
+          "project": "visionpad",
+          "file": "vite.config.js",
+          "update": {
+            "old_port": 8080,
+            "new_port": 3100
+          }
+        },
+        {
+          "project": "surfsense",
+          "file": "docker-compose.yml",
+          "updates": [
+            {"service": "web", "old_port": 3000, "new_port": 3200},
+            {"service": "api", "old_port": 8000, "new_port": 8200}
+          ]
+        },
+        {
+          "project": "suna",
+          "file": "docker-compose.yaml",
+          "updates": [
+            {"service": "frontend", "old_port": 3000, "new_port": 3300},
+            {"service": "backend", "old_port": 8000, "new_port": 8300},
+            {"service": "redis", "old_port": 6379, "new_port": 6380}
+          ]
+        },
+        {
+          "project": "jackson-camp-management",
+          "file": "vite.config.js",
+          "update": {
+            "add_port": 3400
+          }
+        }
+      ]
+    },
+    "phase5_verification": {
+      "description": "Verify organization completed successfully",
+      "checks": [
+        "List all projects in target directory",
+        "Verify no duplicates remain",
+        "Check total disk space used",
+        "Create PROJECT_REGISTRY.md",
+        "Test each project can start (optional)"
+      ]
+    }
+  },
+  "deployment_targets": {
+    "ipfs": {
+      "suitable_projects": ["visionpad", "jackson-camp-management"],
+      "notes": "Static sites suitable for IPFS"
+    },
+    "forgejo": {
+      "suitable_projects": ["all"],
+      "notes": "All projects should be in git repos and pushed to Forgejo"
+    },
+    "zeronet": {
+      "suitable_projects": ["visionpad", "open-notebook"],
+      "notes": "Projects with static builds suitable for ZeroNet"
+    }
+  },
+  "user_preferences": {
+    "has_adhd": true,
+    "communication_style": [
+      "Clear checkboxes for tracking",
+      "Visual summaries and statistics",
+      "One step at a time approach",
+      "Visual file trees",
+      "Clear warnings before destructive operations"
+    ]
+  }
+}

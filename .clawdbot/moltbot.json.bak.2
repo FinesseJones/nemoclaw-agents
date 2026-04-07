@@ -1,0 +1,83 @@
+{
+  "logging": {
+    "level": "info",
+    "file": "/home/node/logs/moltbot.log",
+    "redactSensitive": "tools"
+  },
+  "browser": {
+    "enabled": true,
+    "headless": true
+  },
+  "models": {
+    "providers": {
+      "lmstudio": {
+        "baseUrl": "http://host.docker.internal:1234/v1",
+        "apiKey": "not-required",
+        "api": "openai-responses",
+        "models": [
+          {
+            "id": "*",
+            "name": "LM Studio",
+            "reasoning": false,
+            "input": ["text"],
+            "cost": { "input": 0, "output": 0, "cacheRead": 0, "cacheWrite": 0 },
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "model": { "primary": "lmstudio/liquidai/lfm2-2.6b-exp" },
+      "workspace": "/home/node/clawd",
+      "sandbox": { "mode": "non-main" },
+      "maxConcurrent": 4,
+      "subagents": { "maxConcurrent": 8 }
+    },
+    "list": [
+      {
+        "id": "directors-assistant",
+        "default": true,
+        "name": "Director's Assistant",
+        "agentDir": "/home/node/.clawdbot/agents/directors-assistant",
+        "model": "lmstudio/liquidai/lfm2-2.6b-exp",
+        "identity": { "name": "Director's Assistant" }
+      }
+    ]
+  },
+  "tools": {
+    "allow": [
+      "bash", "process", "read", "write", "edit", "sessions_list", "sessions_history", "sessions_send"
+    ]
+  },
+  "commands": {
+    "native": "auto",
+    "nativeSkills": "auto"
+  },
+  "gateway": {
+    "port": 18789,
+    "mode": "local",
+    "bind": "lan",
+    "controlUi": {
+      "allowInsecureAuth": true,
+      "dangerouslyDisableDeviceAuth": true
+    },
+    "auth": {
+      "mode": "token",
+      "password": "b7x9-Quartz-Veil-Runner-8821",
+      "token": "0cd97ec740df4c572a77eb96ca2b0cf2a6700232ff9993d39a990c8d394da2fb"
+    },
+    "trustedProxies": ["0.0.0.0/0", "127.0.0.1", "::1"]
+  },
+  "skills": {
+    "load": {
+      "extraDirs": ["/home/node/.clawdbot/skills"],
+      "watch": true
+    }
+  },
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  }
+}

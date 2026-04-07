@@ -1,0 +1,53 @@
+{
+  "agent:main:main": {
+    "sessionId": "bdf615d9-7907-4ff2-a0a9-4a62513e0b30",
+    "updatedAt": 1770168453480,
+    "skillsSnapshot": {
+      "prompt": "\n\nThe following skills provide specialized instructions for specific tasks.\nUse the read tool to load a skill's file when the task matches its description.\n\n<available_skills>\n  <skill>\n    <name>bluebubbles</name>\n    <description>Build or update the BlueBubbles external channel plugin for Moltbot (extension package, REST send/probe, webhook inbound).</description>\n    <location>/app/skills/bluebubbles/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>skill-creator</name>\n    <description>Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.</description>\n    <location>/app/skills/skill-creator/SKILL.md</location>\n  </skill>\n  <skill>\n    <name>weather</name>\n    <description>Get current weather and forecasts (no API key required).</description>\n    <location>/app/skills/weather/SKILL.md</location>\n  </skill>\n</available_skills>",
+      "skills": [
+        {
+          "name": "bluebubbles"
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "weather"
+        }
+      ],
+      "resolvedSkills": [
+        {
+          "name": "bluebubbles",
+          "description": "Build or update the BlueBubbles external channel plugin for Moltbot (extension package, REST send/probe, webhook inbound).",
+          "filePath": "/app/skills/bluebubbles/SKILL.md",
+          "baseDir": "/app/skills/bluebubbles",
+          "source": "moltbot-bundled"
+        },
+        {
+          "name": "skill-creator",
+          "description": "Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.",
+          "filePath": "/app/skills/skill-creator/SKILL.md",
+          "baseDir": "/app/skills/skill-creator",
+          "source": "moltbot-bundled"
+        },
+        {
+          "name": "weather",
+          "description": "Get current weather and forecasts (no API key required).",
+          "filePath": "/app/skills/weather/SKILL.md",
+          "baseDir": "/app/skills/weather",
+          "source": "moltbot-bundled"
+        }
+      ],
+      "version": 0
+    },
+    "deliveryContext": {
+      "channel": "local"
+    },
+    "lastChannel": "local",
+    "channel": "local",
+    "modelProvider": "lmstudio",
+    "model": "*",
+    "contextTokens": 200000,
+    "abortedLastRun": false
+  }
+}
